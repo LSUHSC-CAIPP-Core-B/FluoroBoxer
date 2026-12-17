@@ -31,7 +31,7 @@ jobs:
         run: pytest -q
 
   tfrecord-smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     env:
       MPLCONFIGDIR: /tmp/matplotlib
     strategy:
